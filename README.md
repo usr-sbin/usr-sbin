@@ -1,4 +1,4 @@
-[![DevMBTI](http://localhost:3000/api/badge/usr-sbin)](http://localhost:3000/result/usr-sbin)
+[![DevMBTI](https://devmbti.com/api/badge/usr-sbin/1796562362714)](https://devmbti.com/result/usr-sbin)
 
 <!--
 **usr-sbin/usr-sbin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
